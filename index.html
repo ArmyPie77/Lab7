@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width">
+        <title>GEOG 464 - Lab 7</title>
+        
+		<!--put your external stylesheet links here-->
+		<link rel="stylesheet" href="css/styles.css">
+		<!-- link to leaflet styles -->
+		<link rel="stylesheet" type="text/css" href="lib/leaflet/leaflet.css" />
+		<!-- link to leaflet scripts -->
+		<script type="text/javascript" src="lib/leaflet/leaflet.js"></script>
+
+		<!--you can also place internal styles here; you would place these within <style> tags-->
+		
+    </head>
+
+    <body>
+        <!--put your initial page content here-->
+		<div id="div1">
+			<p>In styleAll, styles is an object of Leaflet path options (stroke, color, weight, fillColor, fillOpacity, etc.). The conditional checks if the feature geometry is a Point; if so it sets a white fill, 0.5 fill opacity, turns the stroke on, and sets radius 9. The function returns this styles object, which Leaflet uses to draw each feature. Q4 feature is the GeoJSON feature object. layer is the Leaflet layer created for it</p>
+		</div>
+
+		<select class="li-nav" name="mapdropdown" id="mapdropdown">
+			<option value="map0" selected="selected" disabled>Load a map</option>
+			<option value='mapa'>Map A</option>
+			<option value='mapb'>Map B</option>
+		</select>
+		
+		<div id="mapdiv">
+		</div>
+		
+        <!--you can also use this space for internal scripts; you would place these within <script> tags-->
+
+		<!--put your external script links here-->
+        <script type="text/javascript" src="js/main.js"></script>
+    </body>
+</html>
